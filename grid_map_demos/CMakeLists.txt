@@ -113,74 +113,74 @@ add_executable(
 )
 
 ## Specify libraries to link a library or executable target against
-ament_target_dependencies(
+target_link_libraries(
   simple_demo SYSTEM
   ${dependencies}
 )
 
-ament_target_dependencies(
+target_link_libraries(
   tutorial_demo SYSTEM
   ${dependencies}
 )
 
-ament_target_dependencies(
+target_link_libraries(
   iterators_demo SYSTEM
   ${dependencies}
 )
 
-ament_target_dependencies(image_to_gridmap_demo SYSTEM
+target_link_libraries(image_to_gridmap_demo SYSTEM
   ${dependencies}
 )
 
-ament_target_dependencies(
+target_link_libraries(
   octomap_to_gridmap_demo SYSTEM
   ${dependencies}
   grid_map_octomap
   octomap_msgs
 )
 
-ament_target_dependencies(
+target_link_libraries(
   move_demo SYSTEM
   ${dependencies}
 )
 
-ament_target_dependencies(
+target_link_libraries(
   iterator_benchmark SYSTEM
   grid_map_core
 )
 
-ament_target_dependencies(
+target_link_libraries(
   opencv_demo SYSTEM
   ${dependencies}
   grid_map_cv
 )
 
-ament_target_dependencies(
+target_link_libraries(
   resolution_change_demo SYSTEM
   ${dependencies}
 )
 
 target_link_libraries(filters_demo filters_demo_lib)
 
-ament_target_dependencies(
+target_link_libraries(
   filters_demo_lib SYSTEM
   ${dependencies}
   filters
 )
 
-ament_target_dependencies(
+target_link_libraries(
   filters_demo SYSTEM
   ${dependencies}
   filters
 )
 
-ament_target_dependencies(
+target_link_libraries(
   normal_filter_comparison_demo SYSTEM
   ${dependencies}
   filters
 )
 
-ament_target_dependencies(
+target_link_libraries(
   interpolation_demo SYSTEM
   ${dependencies}
 )

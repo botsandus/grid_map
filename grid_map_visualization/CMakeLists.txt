@@ -52,7 +52,7 @@ add_library(${library_name} SHARED
   src/visualizations/VisualizationBase.cpp
 )
 
-ament_target_dependencies(${library_name} SYSTEM
+target_link_libraries(${library_name} SYSTEM
   ${dependencies}
 )
 
@@ -64,7 +64,7 @@ add_executable(${PROJECT_NAME}
 ## Specify libraries to link executable target against
 target_link_libraries(${PROJECT_NAME} ${library_name})
 
-ament_target_dependencies(${PROJECT_NAME} SYSTEM
+target_link_libraries(${PROJECT_NAME} SYSTEM
   ${dependencies}
 )
 

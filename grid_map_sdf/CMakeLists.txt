@@ -42,7 +42,7 @@ add_library(${PROJECT_NAME}
   src/SignedDistanceField.cpp
 )
 
-ament_target_dependencies(${PROJECT_NAME} SYSTEM
+target_link_libraries(${PROJECT_NAME} SYSTEM
   ${dependencies}
 )
 
